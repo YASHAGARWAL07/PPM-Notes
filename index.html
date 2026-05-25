@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPM · Principles & Practices of Management — Study Notes</title>
+<meta name="description" content="Detailed, exam-ready notes for Principles & Practices of Management (PPM) — B.Tech 4th Sem. Management functions, evolution of management theory, HRM, marketing, financial management.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238a2b1e'/%3E%3Cpath d='M8 22V10h5l3 7 3-7h5v12' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <button id="menu-btn" class="icon-btn" aria-label="Toggle menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <a class="brand" href="#top">
+    <span class="brand-mark">
+      <svg viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="11" fill="var(--brand)"/><path d="M11 31V14h6.5l4.5 10 4.5-10H33v17" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-text"><b>PPM Notes</b><span>Principles &amp; Practices of Mgmt</span></span>
+  </a>
+  <div class="topbar-spacer"></div>
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3" stroke-linecap="round"/></svg>
+    <input id="search" type="text" placeholder="Search topics, definitions, keywords…" autocomplete="off" spellcheck="false">
+    <div class="search-results" id="search-results"></div>
+  </div>
+  <button id="theme-btn" class="icon-btn" aria-label="Toggle dark mode">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+
+<div class="progress-rail"><div class="progress-bar" id="progress"></div></div>
+<div class="scrim" id="scrim"></div>
+
+<div class="shell" id="top">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="nav-label">Foundations</div>
+    <a class="nav-link" href="#intro"><span class="ni">①</span> Introduction to Management</a>
+    <a class="nav-link" href="#evolution"><span class="ni">②</span> Evolution of Mgmt Theory</a>
+    <a class="nav-link" href="#roles"><span class="ni">③</span> Skills, Roles &amp; Functions</a>
+    <a class="nav-link" href="#tools"><span class="ni">④</span> 7S Model &amp; SWOT</a>
+
+    <div class="nav-label">Functions of Management</div>
+    <a class="nav-link" href="#planning"><span class="ni">⑤</span> Planning</a>
+    <a class="nav-link" href="#organizing"><span class="ni">⑥</span> Organizing</a>
+    <a class="nav-link" href="#staffing"><span class="ni">⑦</span> Staffing</a>
+    <a class="nav-link" href="#directing"><span class="ni">⑧</span> Directing</a>
+    <a class="nav-link" href="#controlling"><span class="ni">⑨</span> Controlling &amp; Coordination</a>
+
+    <div class="nav-label">Human Resource Mgmt</div>
+    <a class="nav-link" href="#hrm"><span class="ni">⑩</span> Introduction to HRM</a>
+    <a class="nav-link" href="#hrp"><span class="ni">⑪</span> HR Planning</a>
+    <a class="nav-link" href="#recruit"><span class="ni">⑫</span> Recruitment &amp; Selection</a>
+    <a class="nav-link" href="#train"><span class="ni">⑬</span> Training, Appraisal &amp; Ethics</a>
+
+    <div class="nav-label">Marketing</div>
+    <a class="nav-link" href="#mkt-evol"><span class="ni">⑭</span> Evolution of Marketing</a>
+    <a class="nav-link" href="#mkt-mix"><span class="ni">⑮</span> Marketing Mix (4Ps / 7Ps)</a>
+    <a class="nav-link" href="#segment"><span class="ni">⑯</span> Market Segmentation</a>
+    <a class="nav-link" href="#npd"><span class="ni">⑰</span> New Product Development</a>
+
+    <div class="nav-label">Finance</div>
+    <a class="nav-link" href="#finance"><span class="ni">⑱</span> Financial Management</a>
+  </aside>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main class="content">
+
+    <!-- HERO -->
+    <section class="hero reveal">
+      <span class="hero-eyebrow">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5V5a2 2 0 0 1 2-2h11l3 3v13.5a1.5 1.5 0 0 1-1.5 1.5H6a2 2 0 0 1-2-2z" stroke-linejoin="round"/><path d="M9 8h6M9 12h6M9 16h4" stroke-linecap="round"/></svg>
+        B.Tech · 4th Semester · ESE 2026
+      </span>
+      <h1>Principles &amp; Practices of <em>Management</em></h1>
+      <p class="hero-lede">A complete, exam-ready revision companion built directly from your lecture decks — every concept, definition, diagram and flowchart, organised the way you'll be tested. From the meaning of management to HRM, marketing and finance.</p>
+      <div class="hero-meta">
+        <span class="chip"><b>18</b> Topics</span>
+        <span class="chip"><b>5</b> Units</span>
+        <span class="chip"><b>200+</b> Slides distilled</span>
+        <span class="chip">📌 Keyword-faithful to your PPTs</span>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="num">4M</div><div class="lbl">Resources: Men · Money · Machines · Materials</div></div>
+        <div class="stat"><div class="num">5</div><div class="lbl">Functions: Plan · Organize · Staff · Direct · Control</div></div>
+        <div class="stat"><div class="num">14</div><div class="lbl">Fayol's Principles of Management</div></div>
+        <div class="stat"><div class="num">7Ps</div><div class="lbl">Expanded Marketing Mix</div></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 1 — INTRODUCTION TO MANAGEMENT
+         ============================================================ -->
+    <section class="module" id="intro">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">1</span> Unit I · Foundations</div>
+        <h2>Introduction to Management</h2>
+        <p>What management means, its defining characteristics, objectives, importance, and the three levels at which it operates inside every organisation.</p>
+      </div>
+
+      <h3>What is Management?</h3>
+      <p class="lead">Management is the attainment of organisational goals in an <b>effective</b> and <b>efficient</b> manner through planning, organizing, staffing, directing and controlling organisational resources.</p>
+
+      <p><strong>McFarland</strong> identifies management in four senses — as an organisational or administrative <b>process</b>, as a <b>science or an art</b>, as the <b>group of people</b> running an organisation, and as an <b>occupational career</b>. In the simplest terms, management is <em>"getting things done through people"</em> — directing the actions of a group to achieve a goal in the most efficient manner.</p>
+
+      <div class="callout callout-key">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 11 3 3 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12a9 9 0 1 1-6.2-8.5" stroke-linecap="round"/></svg>
+        <span class="callout-title">The 4 M's — Organisational Resources</span>
+        Management integrates <b>Men</b> (human beings), <b>Money</b>, <b>Machines</b> and <b>Materials</b> to achieve predetermined goals.
+      </div>
+
+      <h3>Key Definitions</h3>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal">
+          <div class="cnum">L&amp;D</div>
+          <h4>Louis &amp; David</h4>
+          <p>The use of people and other resources to accomplish objectives.</p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="cnum">MPF</div>
+          <h4>Mary Parker Follett</h4>
+          <p>The art of getting things done through people.</p>
+        </div>
+        <div class="concept k-orange reveal">
+          <div class="cnum">FWT</div>
+          <h4>Frederick Taylor</h4>
+          <p>The art of knowing what you want to do — in the best and cheapest way.</p>
+        </div>
+      </div>
+
+      <h3>Characteristics of Management</h3>
+      <div class="grid grid-2">
+        <ul>
+          <li><b>Continuous process</b> — functions recur in a never-ending cycle.</li>
+          <li><b>Organized activity</b> — coordinated, structured effort.</li>
+          <li><b>Goal-oriented</b> — aims at accomplishment of predetermined objectives.</li>
+          <li><b>Both a science and an art</b> — systematic knowledge applied with skill.</li>
+        </ul>
+        <ul>
+          <li><b>Group activity</b> — needs collective effort of many people.</li>
+          <li><b>Universal</b> — principles apply across all organisations.</li>
+          <li><b>Integrates resources</b> — blends human and material resources.</li>
+          <li><b>Multidimensional</b> — manages work, people and operations.</li>
+        </ul>
+      </div>
+
+      <h3>Contemporary Management Concepts</h3>
+      <p>Modern management has broadened beyond the classic functions. The contemporary view stresses:</p>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">P</div><h4>Management is a Process</h4><p>A series of interrelated, continuous functions — planning, organising, staffing, directing and controlling.</p></div>
+        <div class="concept reveal"><div class="cnum">E</div><h4>Focus on Effectiveness</h4><p>Achieving the desired goals <em>within the planned time</em>.</p></div>
+        <div class="concept reveal"><div class="cnum">η</div><h4>Need for Efficiency</h4><p>Optimum use of resources — time, money and manpower.</p></div>
+        <div class="concept reveal"><div class="cnum">⚑</div><h4>Leadership &amp; Teams</h4><p>Leading and working effectively in teams.</p></div>
+        <div class="concept reveal"><div class="cnum">⚖</div><h4>Managing Conflict</h4><p>Resolving disputes &amp; strategic thinking.</p></div>
+        <div class="concept reveal"><div class="cnum">✦</div><h4>Problem Solving</h4><p>Developing strong problem-solving skills.</p></div>
+      </div>
+
+      <div class="callout callout-note">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Effective vs Efficient — Know the difference</span>
+        <b>Effectiveness</b> = doing the <em>right things</em> (achieving goals). <b>Efficiency</b> = doing things <em>right</em> (optimum use of resources). A good manager is both.
+      </div>
+
+      <h3>Objectives of Management</h3>
+      <p>Management pursues three categories of objectives simultaneously:</p>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+          <h4>Organisational Objective</h4>
+          <p>Survival · Growth · Profitability — the organisation must sustain and expand itself.</p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M16 7a3 3 0 0 1 0 6M21 20c0-2-1.5-3.5-3.5-4.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Social Objective</h4>
+          <p>Employment opportunities · Fair trade · Sustainable trade practices.</p>
+        </div>
+        <div class="concept k-orange reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg></div>
+          <h4>Individual Objective</h4>
+          <p>Better working conditions · Peer recognition · Better remuneration.</p>
+        </div>
+      </div>
+
+      <h3>Importance of Management</h3>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">↑</div><h4>Increases Efficiency</h4><p>Reduces waste of resources and effort.</p></div>
+        <div class="concept reveal"><div class="cnum">◎</div><h4>Achieves Group Goals</h4><p>Directs individual effort toward common objectives.</p></div>
+        <div class="concept reveal"><div class="cnum">⟳</div><h4>Dynamic Organisation</h4><p>Helps the firm adapt to a changing environment.</p></div>
+        <div class="concept reveal"><div class="cnum">⌂</div><h4>Develops Society</h4><p>Generates wealth, jobs and quality goods.</p></div>
+        <div class="concept reveal"><div class="cnum">★</div><h4>Personal Objectives</h4><p>Helps individuals meet their own goals at work.</p></div>
+        <div class="concept reveal"><div class="cnum">⊕</div><h4>Resource Optimization</h4><p>Best possible use of the 4 M's.</p></div>
+      </div>
+
+      <h3>Levels of Management</h3>
+      <p>Authority and responsibility flow down a three-tier pyramid. The higher the level, the more strategic the work; the lower the level, the more operational.</p>
+
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Management Pyramid</div>
+        <div class="pyramid">
+          <div class="pyr-row pyr-1"><b>Top Level</b><span>Board of Directors · CEO · Managing Director</span></div>
+          <div class="pyr-row pyr-2"><b>Middle Level</b><span>Production / Marketing / Finance Managers · Branch Heads</span></div>
+          <div class="pyr-row pyr-3"><b>Operational Level</b><span>Supervisors &amp; Foremen</span></div>
+        </div>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Level</th><th>Who</th><th>Primary Responsibility</th></tr></thead>
+          <tbody>
+            <tr><td>Top Level</td><td>Board of Directors, CEO, Managing Director</td><td>Frames overall objectives, policies and strategies of the organisation.</td></tr>
+            <tr><td>Middle Level</td><td>Production, Marketing, Finance &amp; divisional managers</td><td>Acts as a link between top &amp; operational levels — interprets top-level plans and converts them into departmental plans.</td></tr>
+            <tr><td>Operational Level</td><td>Supervisors and foremen</td><td>Directly oversee workers; ensure daily tasks follow plans, maintain quality, guide workers and ensure proper use of tools, materials &amp; machinery.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 2 — EVOLUTION OF MANAGEMENT THEORY
+         ============================================================ -->
+    <section class="module" id="evolution">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">2</span> Unit I · Foundations</div>
+        <h2>Evolution of Management Theory</h2>
+        <p>How management thought developed from the late 1800s onward — from scientific management through administrative, behavioral, management science and organizational environment theories.</p>
+      </div>
+
+      <div class="diagram reveal">
+        <div class="diagram-cap">Figure 2.1 — The Evolution of Management Theory</div>
+        <div class="timeline">
+          <div class="tl-bars">
+            <div class="tl-bar"><div class="tl-track" style="left:0;width:46%;background:var(--c-orange);color:var(--c-orange)"><span style="color:#fff">Scientific Management Theory</span></div></div>
+            <div class="tl-bar"><div class="tl-track" style="left:18%;width:64%;background:var(--c-green);color:var(--c-green)"><span style="color:#fff">Administrative Management Theory</span></div></div>
+            <div class="tl-bar"><div class="tl-track" style="left:30%;width:62%;background:var(--c-blue);color:var(--c-blue)"><span style="color:#fff">Behavioral Management Theory</span></div></div>
+            <div class="tl-bar"><div class="tl-track" style="left:48%;width:46%;background:var(--c-green);color:var(--c-green)"><span style="color:#fff">Management Science Theory</span></div></div>
+            <div class="tl-bar"><div class="tl-track" style="left:56%;width:42%;background:var(--c-orange);color:var(--c-orange)"><span style="color:#fff">Organizational Environment Theory</span></div></div>
+          </div>
+          <div class="tl-axis"><span>1890</span><span>1910</span><span>1930</span><span>1950</span><span>1970</span><span>1990</span><span>2000</span></div>
+        </div>
+      </div>
+
+      <h3>Job Specialization &amp; the Division of Labor</h3>
+      <div class="define reveal">
+        <span class="df-tag">Adam Smith · 18th-century economist</span>
+        <p>Smith observed that firms manufactured pins in one of two ways — the <b>craft-style</b>, where each worker did all the steps, and the <b>production-style</b>, where each worker specialized in one step. He realized that <b>job specialization resulted in much higher efficiency and productivity</b>.</p>
+      </div>
+
+      <h3>F.W. Taylor &amp; Scientific Management</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Scientific Management is the <b>systematic study of the relationships between people and tasks</b> for the purpose of redesigning the work process for higher efficiency.</p>
+        <span class="cite">Frederick Taylor, late 1800s</span>
+      </div>
+      <ul>
+        <li>Defined by <b>Frederick Taylor</b> in the late 1800s — regarded as the <b>father of scientific management</b>.</li>
+        <li>Wanted to replace the <b>"rule of thumb"</b> with a scientific method.</li>
+        <li>Sought to <b>reduce the time</b> a worker spent on each task by optimizing the way the task was done.</li>
+        <li>Built on the study of <b>motions</b> and the <b>"economic man"</b> concept.</li>
+      </ul>
+
+      <h3>Administrative Management Theory</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Administrative Management is the <b>study of how to create an organizational structure</b> that leads to high efficiency and effectiveness.</p>
+      </div>
+
+      <h4>Max Weber &amp; Bureaucracy</h4>
+      <p>Max Weber developed the concept of <b>bureaucracy</b> as a formal system of organization and administration designed to ensure efficiency and effectiveness. Weber's system rests on rules, SOPs and norms:</p>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">R</div><h4>Rules</h4><p>Formal written instructions specifying actions to be taken under different circumstances.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">SOP</div><h4>Standard Operating Procedures</h4><p>Specific sets of written instructions about how to perform a certain aspect of a task.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">N</div><h4>Norms</h4><p>Unwritten, informal codes of conduct prescribing how people should act in particular situations.</p></div>
+      </div>
+
+      <h4>Fayol's 14 Principles of Management</h4>
+      <p>Henri Fayol gave fourteen guiding principles that remain the backbone of administrative theory:</p>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Principle</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Division of Labor</td><td>Allows job specialization — but too much specialization can lead to poor quality and worker dissatisfaction.</td></tr>
+            <tr><td>Authority &amp; Responsibility</td><td>Both formal and informal authority, the latter resulting from special expertise.</td></tr>
+            <tr><td>Unity of Command</td><td>Employees should have only <b>one boss</b>.</td></tr>
+            <tr><td>Line of Authority</td><td>A clear chain of command from top to bottom of the firm.</td></tr>
+            <tr><td>Centralization</td><td>The degree to which authority rests at the top of the organization.</td></tr>
+            <tr><td>Unity of Direction</td><td>A single plan of action to guide the organization.</td></tr>
+            <tr><td>Equity</td><td>The provision of justice and the fair, impartial treatment of all employees.</td></tr>
+            <tr><td>Order</td><td>Arranging employees where they are of most value and to provide career opportunities.</td></tr>
+            <tr><td>Initiative</td><td>Fostering creativity and innovation by encouraging employees to act on their own.</td></tr>
+            <tr><td>Discipline</td><td>Obedient, applied, respectful employees are necessary for the organization to function.</td></tr>
+            <tr><td>Remuneration of Personnel</td><td>An equitable, uniform payment system that motivates and contributes to success.</td></tr>
+            <tr><td>Stability of Tenure</td><td>Long-term employment helps develop skills that improve performance.</td></tr>
+            <tr><td>Subordination of Individual Interest</td><td>The interest of the organization takes precedence over that of the individual.</td></tr>
+            <tr><td>Esprit de Corps / Coordination</td><td>Harmony and team spirit bind the organization together.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Behavioral Management Theory</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Behavioral Management is the study of <b>how managers should behave to motivate employees</b> and encourage them to perform at high levels and be committed to the achievement of organizational goals. It focuses on the way a manager should personally manage to motivate employees.</p>
+      </div>
+
+      <h4>Mary Parker Follett</h4>
+      <p>Follett suggested that <b>workers should help in analyzing their own jobs</b> — because if workers have relevant knowledge of the task, they should have a say in how it is performed.</p>
+
+      <h4>McGregor's Theory X and Theory Y</h4>
+      <p>Douglas McGregor proposed two opposing sets of assumptions managers hold about workers:</p>
+      <div class="versus reveal">
+        <div class="vs-side left">
+          <h4>Theory X</h4>
+          <ul>
+            <li>The average worker is <b>lazy</b>, dislikes work and will do as little as possible.</li>
+            <li>Managers must <b>closely supervise and control</b> through reward and punishment.</li>
+          </ul>
+        </div>
+        <div class="vs-mid">vs</div>
+        <div class="vs-side right">
+          <h4>Theory Y</h4>
+          <ul>
+            <li>Workers are <b>not lazy</b>, want to do a good job, and the job itself decides if they like the work.</li>
+            <li>Managers should give <b>freedom</b> to workers.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout callout-exam">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 3 8l9 5 9-5-9-5z" stroke-linejoin="round"/><path d="M3 8v6M7 10.5V15c0 1 2.2 2.5 5 2.5s5-1.5 5-2.5v-4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Exam Tip</span>
+        Remember the five theories in chronological order: <b>Scientific → Administrative → Behavioral → Management Science → Organizational Environment.</b> Pair each with its thinker: Taylor, Fayol/Weber, Follett/McGregor.
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 3 — SKILLS, ROLES & FUNCTIONS
+         ============================================================ -->
+    <section class="module" id="roles">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">3</span> Unit I · Foundations</div>
+        <h2>Managerial Skills, Roles &amp; Functions</h2>
+        <p>The three skills every manager needs, Mintzberg's ten managerial roles, and the five core functions of a manager.</p>
+      </div>
+
+      <h3>Managerial Skills</h3>
+      <p>Managers need three types of skills, the mix changing with the level of management:</p>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 7l-1.5-1.5a2 2 0 0 0-3 0L4 11l9 9 5.5-5.5a2 2 0 0 0 0-3L17 10" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+          <h4>Technical Skills</h4>
+          <p>Specific subject-related skills such as engineering, accounting, etc. Most important at the operational level.</p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M16 7a3 3 0 0 1 0 6" stroke-linecap="round"/></svg></div>
+          <h4>Interpersonal Skills</h4>
+          <p>Skills related to dealing with others — leading, motivating, or controlling them. Vital at every level.</p>
+        </div>
+        <div class="concept k-purple reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2zM9 20h6M10 22h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Conceptual Skills</h4>
+          <p>Ability to discern the critical factors determining an organization's success or failure — "to see the forest in spite of the trees." Most important at the top level.</p>
+        </div>
+      </div>
+
+      <h3>Managerial Roles — What Managers Actually Do</h3>
+      <p>Henry Mintzberg grouped what managers do into three sets of roles: <b>Interpersonal</b>, <b>Informational</b> and <b>Decisional</b>.</p>
+
+      <h4>① Interpersonal Roles</h4>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">↑</div><h4>Figurehead</h4><p>The outward relationship — symbolic head performing ceremonial duties.</p></div>
+        <div class="concept reveal"><div class="cnum">↓</div><h4>Leader</h4><p>The downward relation — motivating and directing subordinates.</p></div>
+        <div class="concept reveal"><div class="cnum">↔</div><h4>Liaison</h4><p>The horizontal relation — maintaining a network of outside contacts.</p></div>
+      </div>
+
+      <h4>② Informational Roles</h4>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">M</div><h4>Monitor</h4><p>Collects information about internal operations and external events.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">D</div><h4>Disseminator</h4><p>Transmits information internally to everyone in the organization — like a telephone switchboard.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">S</div><h4>Spokesman</h4><p>Handles public relations — transmits information to outsiders.</p></div>
+      </div>
+
+      <h4>③ Decisional Roles</h4>
+      <div class="grid grid-4">
+        <div class="concept k-orange reveal"><div class="cnum">E</div><h4>Entrepreneur</h4><p>Initiates change, assumes risk, transforms ideas into useful products.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">DH</div><h4>Disturbance Handler</h4><p>Deals with unforeseen problems and crises.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">RA</div><h4>Resource Allocator</h4><p>Distributes resources across the enterprise.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">N</div><h4>Negotiator</h4><p>Bargains with suppliers, customers etc. in favor of the enterprise.</p></div>
+      </div>
+
+      <h3>Functions of Managers</h3>
+      <p>Every manager performs five interrelated functions in a continuous cycle:</p>
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Five Functions of Management</div>
+        <div class="cycle-grid">
+          <div class="cycle-node"><div class="cy-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Planning</b><span>Selecting missions &amp; objectives; requires decision making.</span></div>
+          <div class="cycle-node"><div class="cy-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><b>Organizing</b><span>Establishing the structure to reach the objective.</span></div>
+          <div class="cycle-node"><div class="cy-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0" stroke-linecap="round"/></svg></div><b>Staffing</b><span>Keeping the organization structure filled with people.</span></div>
+          <div class="cycle-node"><div class="cy-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h12M11 6l6 6-6 6M21 4v16" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Leading</b><span>Influencing people to achieve the objective.</span></div>
+          <div class="cycle-node"><div class="cy-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M6 20v-3M18 20v-9M4 11l5-5 4 4 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Controlling</b><span>Measuring and correcting activities.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 4 — 7S MODEL & SWOT
+         ============================================================ -->
+    <section class="module" id="tools">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">4</span> Unit I · Foundations</div>
+        <h2>McKinsey 7S Model &amp; SWOT Analysis</h2>
+        <p>Two classic strategic-analysis frameworks used to assess organizational design and competitive position.</p>
+      </div>
+
+      <h3>McKinsey 7S Model</h3>
+      <p>The 7S model is used to <b>analyze the company's organizational design</b> so that effectiveness can be achieved through the interaction of seven interdependent elements — three "hard" and four "soft".</p>
+
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Seven Interdependent Elements</div>
+        <div class="seven-s">
+          <div class="ss-node"><b>Strategy</b><span>Plan to build advantage</span></div>
+          <div class="ss-node"><b>Structure</b><span>How the firm is organized</span></div>
+          <div class="ss-node"><b>Systems</b><span>Daily processes &amp; procedures</span></div>
+          <div class="ss-node center"><b>Shared Values</b><span>Core beliefs (centre)</span></div>
+          <div class="ss-node ss-soft"><b>Style</b><span>Leadership approach</span></div>
+          <div class="ss-node ss-soft"><b>Staff</b><span>The people / workforce</span></div>
+          <div class="ss-node ss-soft"><b>Skills</b><span>Competencies of staff</span></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card reveal">
+          <h4 style="color:var(--c-green);margin-top:0">Advantages</h4>
+          <ul>
+            <li>Inclusion of <b>people and process</b> together.</li>
+            <li><b>Wide acceptability</b> across industries.</li>
+            <li>Provides a <b>holistic view</b> of the organization.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h4 style="color:var(--brand);margin-top:0">Disadvantages</h4>
+          <ul>
+            <li>A <b>complex method</b> to apply.</li>
+            <li><b>Lack of a clear roadmap</b> for implementation.</li>
+            <li><b>Tedious</b> for change management.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>SWOT Analysis</h3>
+      <p>SWOT examines internal <b>Strengths</b> &amp; <b>Weaknesses</b> alongside external <b>Opportunities</b> &amp; <b>Threats</b>.</p>
+      <div class="swot reveal">
+        <div class="swot-cell swot-s">
+          <span class="swot-badge">S</span>
+          <h4>Strengths</h4>
+          <ul><li>Strong brand name</li><li>Good market position</li><li>Distribution networks</li><li>Skilled staff</li><li>Healthy profits &amp; reputation</li></ul>
+        </div>
+        <div class="swot-cell swot-w">
+          <span class="swot-badge">W</span>
+          <h4>Weaknesses</h4>
+          <ul><li>Poor brand name</li><li>Low market position</li><li>Weak distribution networks</li><li>Poor staff coordination</li><li>Losses &amp; no name recognition</li></ul>
+        </div>
+        <div class="swot-cell swot-o">
+          <span class="swot-badge">O</span>
+          <h4>Opportunities</h4>
+          <ul><li>Technological advances</li><li>Removal of internal trade barriers</li><li>New distribution channels</li><li>Favourable changes in govt policies</li></ul>
+        </div>
+        <div class="swot-cell swot-t">
+          <span class="swot-badge">T</span>
+          <h4>Threats</h4>
+          <ul><li>Shift in consumer taste</li><li>Increases in taxes</li><li>Competition from other brands</li><li>Decreasing profits</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 5 — PLANNING
+         ============================================================ -->
+    <section class="module" id="planning">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">5</span> Unit II · Functions of Management</div>
+        <h2>Planning</h2>
+        <p>The first and foremost managerial function — deciding in advance what is to be done, who will do it, how and when.</p>
+      </div>
+
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Planning is the process of <b>deciding in advance</b> what is to be done, who is to do it, how it is to be done and when it is to be done. It is the process of determining a course of action so as to achieve the desired results — it <b>bridges the gap from where we are to where we want to go</b>.</p>
+      </div>
+
+      <p>Planning is an <b>intellectual process</b> which lays down the organisation's objectives and develops various courses of action by which those objectives can be achieved. In essence, planning is <em>thinking before the action takes place</em> — it lets us take a peep into the future and decide in advance how to deal with situations we will encounter, involving logical thinking and decision making.</p>
+
+      <h3>The Questions Planning Answers</h3>
+      <div class="pill-row">
+        <span class="pill"><b>What</b> is to be done?</span>
+        <span class="pill"><b>How</b> is it to be done?</span>
+        <span class="pill"><b>Where</b> is it to be done?</span>
+        <span class="pill"><b>When</b> is it to be done?</span>
+        <span class="pill"><b>By whom</b> is it to be done?</span>
+      </div>
+
+      <h3>Characteristics of Planning</h3>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">1</div><h4>First Function</h4><p>The first and foremost managerial function — it precedes all others.</p></div>
+        <div class="concept reveal"><div class="cnum">2</div><h4>Goal Oriented</h4><p>Directed at achieving organizational objectives.</p></div>
+        <div class="concept reveal"><div class="cnum">3</div><h4>Universal</h4><p>Required at every level and in every organization.</p></div>
+        <div class="concept reveal"><div class="cnum">4</div><h4>Continuous Process</h4><p>Plans are made, executed and revised continually.</p></div>
+        <div class="concept reveal"><div class="cnum">5</div><h4>Intellectual Process</h4><p>Requires logical thinking and sound judgement.</p></div>
+        <div class="concept reveal"><div class="cnum">6</div><h4>Futuristic</h4><p>Looks ahead and prepares for the future.</p></div>
+      </div>
+
+      <h3>Importance of Planning</h3>
+      <ul>
+        <li>Helps managers <b>improve future performance</b> by setting objectives and selecting a course of action for the benefit of the organisation.</li>
+        <li><b>Minimises risk and uncertainty</b> by looking ahead into the future.</li>
+        <li><b>Facilitates coordination</b> of activities — reduces overlapping and eliminates unproductive work.</li>
+        <li>States in advance what should be done, so it <b>provides direction for action</b>.</li>
+        <li><b>Uncovers and identifies</b> future opportunities and threats.</li>
+        <li>Sets out <b>standards for controlling</b> — actual performance is compared with the standard and corrected.</li>
+      </ul>
+
+      <h3>Steps Involved in Planning</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Planning Process</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Setting Objectives</b><span>Establish goals for the whole organization and each unit.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Developing Premises</b><span>Establish assumptions about the future environment.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Identifying Alternatives</b><span>List possible courses of action.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Evaluating Alternatives</b><span>Weigh each option against objectives and premises.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Selecting the Best Alternative</b><span>Choose the optimal course of action.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">6</div><div class="fs-body"><b>Implementing &amp; Reviewing</b><span>Put the plan into action and monitor it.</span></div></div>
+        </div>
+      </div>
+
+      <h3>Limitations of Planning</h3>
+      <div class="grid grid-2">
+        <ul>
+          <li><b>Lack of accuracy</b> — based on forecasts that may be wrong.</li>
+          <li><b>Costs</b> — planning consumes time and money.</li>
+          <li>Advance effect on decisions &amp; <b>delay in actions</b>.</li>
+          <li><b>Psychological barrier</b> &amp; resistance to change.</li>
+        </ul>
+        <ul>
+          <li><b>Limited flexibility</b> once plans are set.</li>
+          <li><b>Human elements</b> can derail plans.</li>
+          <li><b>Limited practical value</b> in a rapidly changing environment.</li>
+          <li>Effectiveness of planning is <b>sometimes limited</b> by external factors.</li>
+        </ul>
+      </div>
+
+      <div class="callout callout-note">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Vision Statement — Example (Sony)</span>
+        <i>"Our vision is to create products that become persuasive around the world… Fifty years from now our name will be well known in the world. 'Made in Japan' will mean something fine, not something shoddy."</i> — A vision statement expresses long-term aspiration that guides all planning.
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 6 — ORGANIZING
+         ============================================================ -->
+    <section class="module" id="organizing">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">6</span> Unit II · Functions of Management</div>
+        <h2>Organizing</h2>
+        <p>The function of grouping work, defining authority and responsibility, and establishing relationships so people can work together effectively.</p>
+      </div>
+
+      <h3>Definitions of Organisation</h3>
+      <div class="grid grid-2">
+        <div class="define reveal">
+          <span class="df-tag">Louis A. Allen</span>
+          <p>Organisation is the process of <b>identifying and grouping the work</b> to be performed, defining and delegating responsibility and authority, and establishing relationships for the purpose of enabling people to work most effectively together in accomplishing objectives.</p>
+        </div>
+        <div class="define reveal">
+          <span class="df-tag">Koontz &amp; O'Donnell</span>
+          <p>Organisation involves the <b>grouping of activities</b> necessary to accomplish goals and plans, the assignment of these activities to appropriate departments, and the provision of authority, delegation and coordination.</p>
+        </div>
+        <div class="define reveal">
+          <span class="df-tag">McFarland</span>
+          <p>An <b>identifiable group of people</b> contributing their efforts towards the attainment of goals.</p>
+        </div>
+        <div class="define reveal">
+          <span class="df-tag">Mooney &amp; Railey</span>
+          <p>Organisation is the <b>form of every human association</b> for the attainment of a common purpose.</p>
+        </div>
+      </div>
+
+      <div class="callout callout-key">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 11 3 3 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12a9 9 0 1 1-6.2-8.5" stroke-linecap="round"/></svg>
+        <span class="callout-title">Common Thread Across Definitions</span>
+        Every definition shares three ideas — <b>grouping of activities</b>, <b>assignment of authority &amp; responsibility</b>, and <b>establishing relationships</b> so that a group of people can achieve common goals.
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 7 — STAFFING
+         ============================================================ -->
+    <section class="module" id="staffing">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">7</span> Unit II · Functions of Management</div>
+        <h2>Staffing</h2>
+        <p>Filling and keeping filled the positions in the organisation structure with the right people at the right place.</p>
+      </div>
+
+      <p class="lead">After planning and organizing, the next function of management is <b>Staffing</b>. It is important to have a good organization structure — but it is even more important to fill the jobs with the right people.</p>
+
+      <p>Filling and keeping filled the positions provided for by the organization structure with the right people at the right place is the staffing phase of the management function. <b>All managers have a responsibility for staffing.</b> The function deals with the human elements of management, and has assumed great importance today because of rapid advancement of technology, increasing size of organizations and the complex behavior of human beings.</p>
+
+      <div class="define reveal">
+        <span class="df-tag">Koontz &amp; O'Donnell</span>
+        <p>Staffing involves <b>managing the organization structure</b> through proper and effective selection, appraisal and development of personnel to fill the roles designed into the structure.</p>
+      </div>
+
+      <h3>Importance of Staffing</h3>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">✓</div><h4>Finds Efficient Workers</h4><p>Helps locate and place capable people.</p></div>
+        <div class="concept reveal"><div class="cnum">↑</div><h4>Increased Productivity</h4><p>Right people in right roles raise output.</p></div>
+        <div class="concept reveal"><div class="cnum">≈</div><h4>Maintains Harmony</h4><p>Proper placement reduces conflict.</p></div>
+        <div class="concept reveal"><div class="cnum">⚑</div><h4>Morale Boosting</h4><p>Fair appraisal &amp; growth raise morale.</p></div>
+        <div class="concept reveal"><div class="cnum">⊕</div><h4>Optimum Utilization</h4><p>Best use of human resources.</p></div>
+      </div>
+
+      <h3>What Staffing Involves</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Staffing Sub-functions</div>
+        <div class="chevron-flow">
+          <div class="chevron"><span class="step-tag">1</span>Manpower Planning</div>
+          <div class="chevron"><span class="step-tag">2</span>Recruitment, Selection &amp; Placement</div>
+          <div class="chevron"><span class="step-tag">3</span>Training &amp; Development</div>
+          <div class="chevron"><span class="step-tag">4</span>Remuneration</div>
+          <div class="chevron"><span class="step-tag">5</span>Performance Appraisal</div>
+          <div class="chevron"><span class="step-tag">6</span>Promotions &amp; Transfer</div>
+        </div>
+      </div>
+      <p><b>Manpower Planning</b> means estimating manpower in terms of searching for, choosing the person and giving them the right place.</p>
+    </section>
+
+    <!-- ============================================================
+         MODULE 8 — DIRECTING
+         ============================================================ -->
+    <section class="module" id="directing">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">8</span> Unit II · Functions of Management</div>
+        <h2>Directing</h2>
+        <p>The interpersonal function that actuates organizational methods — influencing, guiding, supervising and motivating subordinates toward organizational goals.</p>
+      </div>
+
+      <p class="lead">Directing is that part of the managerial function which <b>actuates the organizational methods</b> to work efficiently for the achievement of organizational purposes.</p>
+
+      <p>Direction is the <b>inter-personal aspect</b> of management which deals directly with influencing, guiding, supervising and motivating subordinates for the achievement of organizational goals.</p>
+
+      <div class="define reveal">
+        <span class="df-tag">Koontz &amp; O'Donnell</span>
+        <p>Direction is the <b>interpersonal aspect of managing</b> by which subordinates are led to understand and contribute effectively and efficiently to the attainment of enterprise objectives.</p>
+      </div>
+
+      <h3>Elements of Directing</h3>
+      <div class="grid grid-4">
+        <div class="concept k-blue reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3" stroke-linecap="round"/></svg></div>
+          <h4>Supervision</h4><p>Overseeing subordinates at work.</p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+          <h4>Motivation</h4><p>Inspiring people to give their best.</p>
+        </div>
+        <div class="concept k-orange reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h12M11 6l6 6-6 6M21 4v16" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Leadership</h4><p>Guiding &amp; influencing the group.</p>
+        </div>
+        <div class="concept k-purple reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4L3 21l1.1-9A8.4 8.4 0 1 1 21 11.5z" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+          <h4>Communication</h4><p>Exchanging information &amp; ideas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 9 — CONTROLLING & COORDINATION
+         ============================================================ -->
+    <section class="module" id="controlling">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">9</span> Unit II · Functions of Management</div>
+        <h2>Controlling &amp; Coordination</h2>
+        <p>Ensuring actual performance matches expected performance, and harmonising the efforts of all subordinates toward common goals.</p>
+      </div>
+
+      <h3>Controlling</h3>
+      <p class="lead">Controlling is seeing that <b>actual performance is guided towards expected performance</b>. All other functions of management cannot be completed effectively without performance of the control function.</p>
+
+      <p>It implies <b>measurement of accomplishment against the standards</b> and correction of deviation, if any, to ensure achievement of organizational goals. An efficient system of control even helps to <b>predict deviations before they actually occur</b>.</p>
+
+      <div class="define reveal">
+        <span class="df-tag">Theo Haimann</span>
+        <p>Controlling is the process of <b>checking whether or not proper progress is being made</b> towards the objectives and goals, and acting if necessary to correct any deviation.</p>
+      </div>
+
+      <h3>Controlling Process</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Four Steps of the Control Process</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Establish Standards</b><span>Set standard performance / benchmarks.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Measure Actual Performance</b><span>Record what is actually being achieved.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Compare &amp; Find Deviation</b><span>Compare actual with standard; identify gaps.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Corrective Action</b><span>Take steps to close the deviation.</span></div></div>
+        </div>
+      </div>
+
+      <h3>Significance of a Good Control System</h3>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">→</div><h4>Basis of Future Action</h4><p>Provides data to plan ahead.</p></div>
+        <div class="concept reveal"><div class="cnum">✓</div><h4>Facilitates Decisions</h4><p>Supports informed decision making.</p></div>
+        <div class="concept reveal"><div class="cnum">≡</div><h4>Discipline &amp; Order</h4><p>Maintains order in the organization.</p></div>
+        <div class="concept reveal"><div class="cnum">⇄</div><h4>Proper Coordination</h4><p>Keeps activities synchronized.</p></div>
+        <div class="concept reveal"><div class="cnum">⚑</div><h4>Directs Motivation</h4><p>Links performance to motivation.</p></div>
+        <div class="concept reveal"><div class="cnum">▣</div><h4>Effective Implementation</h4><p>Ensures plans are executed well.</p></div>
+      </div>
+
+      <h3>Coordination</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Coordination refers to the <b>synchronization and harmonization</b> of the efforts of subordinates towards the achievement of common goals.</p>
+      </div>
+
+      <h4>Importance of Coordination</h4>
+      <div class="pill-row">
+        <span class="pill"><b>Division of Labour</b></span>
+        <span class="pill"><b>Growth in Size</b></span>
+        <span class="pill"><b>Interdependence of Units</b></span>
+        <span class="pill"><b>Growing Specialization</b></span>
+      </div>
+      <p>As organisations grow larger, divide labour further and become more specialised, their units become increasingly interdependent — making coordination the binding force that holds management together.</p>
+    </section>
+
+    <!-- ============================================================
+         MODULE 10 — INTRODUCTION TO HRM
+         ============================================================ -->
+    <section class="module" id="hrm">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">10</span> Unit III · Human Resource Management</div>
+        <h2>Introduction to HRM</h2>
+        <p>The concept, history, functions, emerging role and challenges of Human Resource Management — facilitating the most effective use of people to achieve organizational goals.</p>
+      </div>
+
+      <div class="define reveal">
+        <span class="df-tag">Ivancevich &amp; Glueck</span>
+        <p>Personnel / Human Resource Management is the function performed in organizations that <b>facilitates the most effective use of people (employees)</b> to achieve organizational goals.</p>
+      </div>
+
+      <h3>Four Functions of HRM</h3>
+      <div class="grid grid-4">
+        <div class="concept k-blue reveal"><div class="cnum">A</div><h4>Acquiring</h4><p>Bringing the right people into the organization.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">D</div><h4>Developing</h4><p>Building skills and capabilities.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">M</div><h4>Motivating</h4><p>Encouraging high performance.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">R</div><h4>Retaining</h4><p>Keeping valuable human resources.</p></div>
+      </div>
+
+      <h3>History of HRM</h3>
+      <div class="grid grid-3">
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--c-orange)">① Scientific Management Approach</h4>
+          <ul>
+            <li><b>Frederick Taylor</b> — father of scientific management.</li>
+            <li>Focused on the study of <b>motions</b>.</li>
+            <li>Replaced the "rule-of-thumb" method to accomplish a task.</li>
+            <li>Built on the <b>"economic man"</b> concept.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--c-green)">② Human Relations Approach</h4>
+          <p style="margin-bottom:10px">Recognized that employee productivity is affected not only by job design and economic rewards. <b>Reasons it failed</b> to raise productivity &amp; satisfaction:</p>
+          <ul>
+            <li>Did not recognize <b>individual differences</b>.</li>
+            <li>Did not recognize the need for <b>job structure</b>.</li>
+            <li>Ignored the influence of employee satisfaction on work.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--c-blue)">③ Human Resources Approach</h4>
+          <p>Views people as a key resource. Built on the cycle: <b>Employee Motivation → Employee Performance → Employee Rewards</b>, all driving <b>Organizational Performance</b>.</p>
+        </div>
+      </div>
+
+      <h3>Functions of HRM</h3>
+      <div class="versus reveal">
+        <div class="vs-side left">
+          <h4>Managerial Functions</h4>
+          <ul>
+            <li>Planning</li><li>Organizing</li><li>Staffing</li><li>Directing</li><li>Controlling</li>
+          </ul>
+        </div>
+        <div class="vs-mid">+</div>
+        <div class="vs-side right">
+          <h4>Operative Functions</h4>
+          <ul>
+            <li>Employment</li><li>Human Resources Development</li><li>Compensation</li><li>Employee Relations</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Emerging Role of HRM</h3>
+      <div class="grid grid-2">
+        <div class="define reveal">
+          <span class="df-tag">Competitive Advantage</span>
+          <p>Human resources are a source of competitive advantage — <b>all corporate strengths are dependent on people</b>.</p>
+        </div>
+        <div class="define reveal">
+          <span class="df-tag">Human Resource Accounting (Eric)</span>
+          <p>Accounting for people as organizational resources — the <b>measurement of cost and value of people</b> for an organization.</p>
+        </div>
+      </div>
+
+      <h3>Role of HR Executives</h3>
+      <div class="pill-row">
+        <span class="pill"><b>Service Provider</b></span>
+        <span class="pill"><b>Executive</b></span>
+        <span class="pill"><b>Facilitator</b></span>
+        <span class="pill"><b>Consultant</b></span>
+        <span class="pill"><b>Auditor</b></span>
+      </div>
+
+      <h3>Challenges to HR Professionals</h3>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">↑</div><h4>Worker Productivity</h4><p>Raising output per employee.</p></div>
+        <div class="concept reveal"><div class="cnum">★</div><h4>Quality Improvement</h4><p>Continual improvement in quality.</p></div>
+        <div class="concept reveal"><div class="cnum">⟳</div><h4>Changing Attitudes</h4><p>Of the modern workforce.</p></div>
+        <div class="concept reveal"><div class="cnum">§</div><h4>Impact of Government</h4><p>Compliance with regulation.</p></div>
+        <div class="concept reveal"><div class="cnum">♥</div><h4>Quality of Work Life</h4><p>Better working environments.</p></div>
+        <div class="concept reveal"><div class="cnum">⚙</div><h4>Technology &amp; Training</h4><p>Keeping skills current.</p></div>
+      </div>
+
+      <div class="callout callout-note">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Strategic HRM (SHRM)</span>
+        Strategic HRM is the <b>optimum utilization of human resources</b>. It involves designing HR goals <em>in alignment with the goals of the organization</em>.
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 11 — HUMAN RESOURCE PLANNING
+         ============================================================ -->
+    <section class="module" id="hrp">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">11</span> Unit III · Human Resource Management</div>
+        <h2>Human Resource Planning (HRP)</h2>
+        <p>Ensuring the right number of qualified people, in the right job, at the right time — and managing forecasted demand or surplus of manpower.</p>
+      </div>
+
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Human Resource Planning is the process of ensuring the <b>right number of qualified people, into the right job at the right time</b>, to deliver results in an efficient and effective manner.</p>
+      </div>
+
+      <h3>Objectives of HRP</h3>
+      <ul>
+        <li>To maintain the required <b>quantity and quality</b> of human resources.</li>
+        <li>To <b>forecast the turnover / attrition</b> rates.</li>
+        <li>To <b>optimize staffing</b> in the organization.</li>
+        <li>To utilize human resources <b>effectively and efficiently</b>.</li>
+      </ul>
+
+      <h3>HRP at Different Planning Levels</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Level</th><th>Focus &amp; Issues</th></tr></thead>
+          <tbody>
+            <tr><td>Corporate-level Planning</td><td>Considers changing market situation, strategic plans, anticipated technological changes. Issues: employment policy, welfare policy, development policy.</td></tr>
+            <tr><td>Intermediate-level Planning</td><td>Done at the Strategic Business Unit (SBU) level. Issues: recruitment / layoff strategy, retaining strategy.</td></tr>
+            <tr><td>Operations Planning</td><td>Plans for training &amp; development, recruitment to match requirements. Planning is critical.</td></tr>
+            <tr><td>Short-term Activities Planning</td><td>Day-to-day activities like grievance handling. Planning is critical.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>The Human Resource Planning Model</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">HRP Model — Demand vs Surplus</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">①</div><div class="fs-body"><b>Organizational Plans &amp; Objectives</b><span>Start from the firm's strategy.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">②</div><div class="fs-body"><b>Identify Future HR Requirements</b><span>Forecast what manpower the future needs.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">③</div><div class="fs-body"><b>Compare with Current HR Inventory</b><span>Match future need against people on hand.</span></div></div>
+          <div class="flow-arrow"></div>
+        </div>
+        <div class="versus" style="margin-top:18px">
+          <div class="vs-side left">
+            <h4 style="color:var(--c-green)">If Shortage (Demand)</h4>
+            <ul>
+              <li>Determine numbers, levels &amp; criticality of vacancies.</li>
+              <li>Analyze cost &amp; time of managing the demand.</li>
+              <li>Choose resources &amp; methods of <b>recruitment</b>.</li>
+            </ul>
+          </div>
+          <div class="vs-mid">OR</div>
+          <div class="vs-side right">
+            <h4 style="color:var(--brand)">If Surplus (Redundancy)</h4>
+            <ul>
+              <li>Determine redundant numbers.</li>
+              <li>Analyze cost &amp; time of managing surplus.</li>
+              <li><b>Redeploy</b> or <b>Retrench</b>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3>The Process of HRP</h3>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal">
+          <div class="cnum">1</div><h4>Assess Current HR &amp; Make Inventory</h4>
+          <p>First step. Job analysis provides input; an inventory of resources is prepared.</p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="cnum">2</div><h4>Forecasting</h4>
+          <p>Future needs vs current availability. Methods: <b>Time Series Analysis, Regression Analysis, Productivity Ratios</b>. Considers objectives, job market, culture &amp; technology.</p>
+        </div>
+        <div class="concept k-orange reveal">
+          <div class="cnum">3</div><h4>Matching Inventory with Requirements</h4>
+          <p>Future requirements matched with current inventory; management decides recruitment or retrenchment.</p>
+        </div>
+      </div>
+
+      <h3>Managing Forecasted Demand / Surplus</h3>
+      <div class="grid grid-2">
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--c-green)">Managing Future Demand</h4>
+          <ul>
+            <li>Decide on employing <b>permanent or temporary</b> staff.</li>
+            <li>Decide on <b>training existing staff</b> to fill the demand.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--brand)">Managing Future Surplus</h4>
+          <ul>
+            <li><b>Natural attrition</b> helps reduce a small number of employees.</li>
+            <li>Suitable action for reducing a larger number of employees.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Dealing with Surplus Manpower</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Technique</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Retrenchment</td><td>Termination of an employee because their job has become redundant.</td></tr>
+            <tr><td>Outplacement</td><td>Searching employment opportunities for the displaced employees.</td></tr>
+            <tr><td>Lay-Offs</td><td>Separation of employees from the organization for business or economic reasons.</td></tr>
+            <tr><td>Leave of Absence without Pay</td><td>Employees look for a new job or return after their leave period.</td></tr>
+            <tr><td>Loaning</td><td>Loaning managers for a specified period to other organizations.</td></tr>
+            <tr><td>Work Sharing</td><td>Two workers share the job and the salary of one.</td></tr>
+            <tr><td>Reduced Work Hours</td><td>Workers accept less pay &amp; fewer hours to avoid colleagues being retrenched.</td></tr>
+            <tr><td>Early / Voluntary Retirement</td><td>Targets employees a few years from retirement to reduce headcount.</td></tr>
+            <tr><td>Attrition</td><td>Separation due to resignation, retirement, etc.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 12 — RECRUITMENT & SELECTION
+         ============================================================ -->
+    <section class="module" id="recruit">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">12</span> Unit III · Human Resource Management</div>
+        <h2>Recruitment &amp; Selection</h2>
+        <p>The process of identifying, attracting and hiring people — and then choosing the most suitable candidate through tests and interviews.</p>
+      </div>
+
+      <h3>Recruitment</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Recruitment refers to the process of <b>identifying, attracting, interviewing, selecting, hiring and onboarding</b> employees. In other words, it involves everything from the identification of a staffing need to filling it.</p>
+      </div>
+      <p>HR is responsible for facilitating the overall goals of the organization through effective administration of human capital — focusing on employees as the company's <b>most important asset</b>.</p>
+
+      <h4>Process of Recruitment</h4>
+      <div class="diagram reveal">
+        <div class="diagram-cap">From Need Identification to Onboarding</div>
+        <div class="chevron-flow">
+          <div class="chevron"><span class="step-tag">1</span>Identify Hiring Need</div>
+          <div class="chevron"><span class="step-tag">2</span>Develop Recruitment Plan</div>
+          <div class="chevron"><span class="step-tag">3</span>Write Job Description</div>
+          <div class="chevron"><span class="step-tag">4</span>Advertise Position</div>
+          <div class="chevron"><span class="step-tag">5</span>Recruit the Position</div>
+          <div class="chevron"><span class="step-tag">6</span>Review Applications</div>
+          <div class="chevron"><span class="step-tag">7</span>Phone / Initial Screening</div>
+          <div class="chevron"><span class="step-tag">8</span>Interviews</div>
+          <div class="chevron"><span class="step-tag">9</span>Applicant Assessment</div>
+          <div class="chevron"><span class="step-tag">10</span>Background &amp; Reference Check</div>
+          <div class="chevron"><span class="step-tag">11</span>Decision &amp; Job Offer</div>
+          <div class="chevron"><span class="step-tag">12</span>Hiring &amp; Onboarding</div>
+        </div>
+      </div>
+
+      <h4>Types of Recruiting</h4>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">In</div><h4>Internal Recruiting</h4><p>Filling positions from within the organization.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">Ex</div><h4>External Recruiting</h4><p>Hiring from outside the organization.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">R</div><h4>Retained Recruiting</h4><p>Hiring an external HR / recruitment firm.</p></div>
+      </div>
+
+      <h4>Importance of Recruitment</h4>
+      <ul>
+        <li>Determines current and future job requirements and plans accordingly.</li>
+        <li>Increases the <b>pool of candidates</b> at minimal cost.</li>
+        <li>Increases the <b>success rate</b> of selecting the right candidates.</li>
+        <li>Reduces the probability of short-term employments.</li>
+        <li>Meets the organization's <b>social and legal obligations</b> regarding the workforce.</li>
+        <li>Creates a <b>talent pool</b> enabling selection of the right candidate for the right job.</li>
+        <li>Links potential employees with employers and evaluates recruitment techniques.</li>
+      </ul>
+
+      <h3>Selection</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Selection is the process of <b>choosing the most suitable candidate</b> for the vacant position — selecting individuals with the prerequisite qualifications and capabilities to fill the jobs in the organization.</p>
+      </div>
+
+      <h4>Selection Process</h4>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Eight Steps of Selection</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Preliminary Interview</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Receiving Applications</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Screening of Applications</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Employment Tests</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Interview</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">6</div><div class="fs-body"><b>Reference Checking</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">7</div><div class="fs-body"><b>Medical Examination</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">8</div><div class="fs-body"><b>Final Selection</b></div></div>
+        </div>
+      </div>
+
+      <h4>Selection Tests</h4>
+      <div class="grid grid-2">
+        <div class="concept reveal"><div class="cnum">IQ</div><h4>Intelligence Tests</h4><p>Measure logical reasoning, analytical skills and general knowledge.</p></div>
+        <div class="concept reveal"><div class="cnum">A</div><h4>Aptitude Tests</h4><p>Measure ability to learn a given job when given adequate training.</p></div>
+        <div class="concept reveal"><div class="cnum">P</div><h4>Achievement Tests</h4><p>Proficiency / knowledge tests — measure job-related proficiency.</p></div>
+        <div class="concept reveal"><div class="cnum">S</div><h4>Situational Tests</h4><p>Used for middle/senior selection — simulated business situations, group discussions, in-basket exercises, business games.</p></div>
+        <div class="concept reveal"><div class="cnum">In</div><h4>Interest Tests</h4><p>Identify the degree of interest a candidate has in a job.</p></div>
+        <div class="concept reveal"><div class="cnum">Pe</div><h4>Personality Tests</h4><p>Assess value system, emotions, maturity, self-confidence, tact, optimism, judgment, dominance/submission.</p></div>
+        <div class="concept reveal"><div class="cnum">Po</div><h4>Polygraph Tests</h4><p>Test validity &amp; truthfulness by monitoring physical changes while answering.</p></div>
+        <div class="concept reveal"><div class="cnum">G</div><h4>Graphology</h4><p>Examines handwriting to assess personality, emotional characteristics and honesty.</p></div>
+      </div>
+
+      <h4>Interviews</h4>
+      <p>Interviews progress through three broad stages — <b>Preliminary Interview → Selection Interview → Decision-making Interview</b> — and come in several methods:</p>
+      <div class="pill-row">
+        <span class="pill">Formal &amp; Structured</span>
+        <span class="pill">Unstructured</span>
+        <span class="pill">Stress Interview</span>
+        <span class="pill">Group Interview</span>
+        <span class="pill">Panel Interview</span>
+        <span class="pill">In-depth Interview</span>
+      </div>
+
+      <h4>The Interview Process</h4>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Seven Stages of Conducting an Interview</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Preparation</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Setting</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Conduct of Interview</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Closing an Interview</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Evaluation</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">6</div><div class="fs-body"><b>Reference Checks</b></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">7</div><div class="fs-body"><b>Medical Examination</b></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 13 — TRAINING, APPRAISAL & ETHICS
+         ============================================================ -->
+    <section class="module" id="train">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">13</span> Unit III · Human Resource Management</div>
+        <h2>Training, Development, Appraisal &amp; Ethics</h2>
+        <p>Developing employees, evaluating their performance, rewarding them, and managing it all ethically.</p>
+      </div>
+
+      <h3>Training and Development</h3>
+      <p class="lead">Training &amp; development should be a <b>continuous process</b> which improves the knowledge, skills and attitude of employees to perform better at their current job, and grooms them to take charge of higher positions. <b>Training is short-term; development is long-term.</b></p>
+
+      <div class="grid grid-3">
+        <div class="define reveal"><span class="df-tag">Black (1961)</span><p>Training is imparting <b>job knowledge</b> to employees so they can carry out orders smoothly, efficiently and cooperatively.</p></div>
+        <div class="define reveal"><span class="df-tag">Oatey (1970)</span><p>Any activity which deliberately attempts to <b>improve a person's skill</b> at a task.</p></div>
+        <div class="define reveal"><span class="df-tag">Hesseling (1971)</span><p>A sequence of experiences or opportunities designed to <b>modify behavior</b> to attain a stated objective.</p></div>
+      </div>
+
+      <h4>Training vs Development</h4>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Aspect</th><th>Training</th><th>Development</th></tr></thead>
+          <tbody>
+            <tr><td>Definition</td><td>Short-term, skill-specific learning for current job performance.</td><td>Long-term process for overall personal/professional growth.</td></tr>
+            <tr><td>Duration</td><td>Days / weeks (immediate).</td><td>Months / years (ongoing).</td></tr>
+            <tr><td>Focus</td><td>Present role needs; technical/soft skills.</td><td>Future roles, leadership, potential.</td></tr>
+            <tr><td>Objective</td><td>Improve efficiency, close skill gaps.</td><td>Build capabilities, career progression.</td></tr>
+            <tr><td>Audience</td><td>All levels, especially new/operational staff.</td><td>High-potentials, managers.</td></tr>
+            <tr><td>Scope</td><td>Narrow, job-oriented.</td><td>Broad, career-oriented.</td></tr>
+            <tr><td>Outcome</td><td>Better current performance, fewer errors.</td><td>Adaptability, innovation, retention.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>Importance of Training &amp; Development</h4>
+      <div class="grid grid-3">
+        <div class="concept reveal"><div class="cnum">↑</div><h4>Skill Enhancement</h4><p>Equips employees with latest technical/soft skills, improving efficiency and reducing errors.</p></div>
+        <div class="concept reveal"><div class="cnum">⚡</div><h4>Productivity Boost</h4><p>Trained workforce completes tasks faster with higher quality.</p></div>
+        <div class="concept reveal"><div class="cnum">♥</div><h4>Employee Retention</h4><p>Shows investment in career progression.</p></div>
+        <div class="concept reveal"><div class="cnum">⟳</div><h4>Adaptability</h4><p>Prepares for tech changes, market shifts and compliance.</p></div>
+        <div class="concept reveal"><div class="cnum">★</div><h4>Competitive Edge</h4><p>Fosters innovation, leadership and customer satisfaction.</p></div>
+        <div class="concept reveal"><div class="cnum">☺</div><h4>Job Satisfaction</h4><p>Empowered employees feel valued, increasing engagement.</p></div>
+      </div>
+
+      <h4>Types of Training &amp; Development</h4>
+      <div class="grid grid-2">
+        <ul>
+          <li><b>Orientation / Induction Training</b> — new-hire acclimatization to culture, policies and job roles.</li>
+          <li><b>On-the-Job Training (OJT)</b> — hands-on learning via job shadowing, coaching, job rotation.</li>
+          <li><b>Off-the-Job Training</b> — workshops/seminars, e-learning modules, external courses/conferences.</li>
+          <li><b>Technical / Skill Training</b> — job-specific skills (software, machinery, compliance).</li>
+        </ul>
+        <ul>
+          <li><b>Soft Skills Training</b> — communication, leadership, teamwork, time management.</li>
+          <li><b>Management / Leadership Development</b> — strategic thinking, decision-making for supervisory roles.</li>
+          <li><b>Cross-Functional Training</b> — multi-skill development for flexibility.</li>
+        </ul>
+      </div>
+
+      <h3>Performance Appraisal</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Performance appraisal is a <b>systematic HR process to evaluate employee job performance</b> against set standards, goals and competencies. It provides feedback for improvement and informs decisions on rewards, promotions and development.</p>
+      </div>
+
+      <h4>Importance in HRM</h4>
+      <ul>
+        <li><b>Feedback &amp; Improvement</b> — identifies strengths/weaknesses, guiding performance enhancement and goal-setting.</li>
+        <li><b>Career Development</b> — pinpoints training needs, promotions and succession planning.</li>
+        <li><b>Rewards &amp; Motivation</b> — supports pay raises, bonuses and recognition for high performers.</li>
+        <li><b>Productivity Boost</b> — aligns individual efforts with organizational goals.</li>
+        <li><b>Retention &amp; Engagement</b> — builds communication, accountability and job satisfaction.</li>
+      </ul>
+
+      <h4>Steps in Performance Appraisal</h4>
+      <div class="diagram reveal">
+        <div class="diagram-cap">The Appraisal Cycle</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Establish Performance Standards</b><span>Define clear, measurable criteria (KPIs, SMART goals).</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Communicate Standards</b><span>Share expectations early via meetings or documents.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Measure Actual Performance</b><span>Collect data — observations, reports, self-assessments, metrics.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Compare Performance</b><span>Analyze gaps between actual results and standards.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Discuss Appraisal</b><span>One-on-one feedback, recognize achievements, set future goals.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">6</div><div class="fs-body"><b>Initiate Corrective Actions</b><span>Training, rewards, plans; follow up with monitoring.</span></div></div>
+        </div>
+      </div>
+
+      <h3>Compensation and Benefits</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Compensation &amp; benefits refer to the <b>total rewards package</b> provided to employees. <b>Compensation</b> includes direct monetary payments like salary and bonuses, while <b>benefits</b> cover non-monetary perks like health insurance and paid leave.</p>
+      </div>
+      <div class="versus reveal">
+        <div class="vs-side left">
+          <h4 style="color:var(--c-blue)">Compensation (Direct)</h4>
+          <ul>
+            <li>Base salary or hourly wages.</li>
+            <li>Bonuses, commissions, incentives, equity.</li>
+            <li>Overtime or shift pay.</li>
+          </ul>
+        </div>
+        <div class="vs-mid">vs</div>
+        <div class="vs-side right">
+          <h4 style="color:var(--brand)">Benefits (Indirect)</h4>
+          <ul>
+            <li>Health/life insurance, retirement plans (e.g., provident fund).</li>
+            <li>Paid time off, wellness programs.</li>
+            <li>Perks — flexible hours, tuition reimbursement.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Ethics in HRM</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Ethics in HRM refers to the <b>moral principles guiding HR professionals</b> in fair, transparent and respectful treatment of employees during recruitment, management and decision-making — aligning decisions with values like integrity, equity and compliance.</p>
+      </div>
+
+      <h4>Core Principles</h4>
+      <div class="grid grid-3">
+        <div class="concept k-green reveal"><div class="cnum">⚖</div><h4>Fairness &amp; Non-Discrimination</h4><p>Equal treatment regardless of gender, caste or background; avoids bias in hiring/promotions.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">🔒</div><h4>Confidentiality</h4><p>Protecting employee data and privacy.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">◎</div><h4>Transparency</h4><p>Clear communication on policies, appraisals and changes.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">✗</div><h4>Conflict Avoidance</h4><p>No personal gains influencing HR actions.</p></div>
+        <div class="concept k-teal reveal"><div class="cnum">♥</div><h4>Employee Well-Being</h4><p>Promoting safe, inclusive environments.</p></div>
+        <div class="concept k-gold reveal"><div class="cnum">↑</div><h4>Importance</h4><p>Builds trust &amp; retention, ensures legal compliance, fosters positive culture and engagement.</p></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 14 — EVOLUTION OF MARKETING
+         ============================================================ -->
+    <section class="module" id="mkt-evol">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">14</span> Unit IV · Marketing</div>
+        <h2>Evolution of Marketing</h2>
+        <p>How marketing thought evolved from simple trade through production, sales and finally the modern marketing concept centred on the customer.</p>
+      </div>
+
+      <p class="lead">Marketing as we know it today began in the late 1920s. <b>Marketing is the anticipation, management and satisfaction of demand through the exchange process.</b></p>
+
+      <h3>The Eras of Marketing</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Evolution Through the Eras</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Simple Trade Era</b><span>Focus: Selling.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Production Era</b><span>Focus: Increase supply. "Supply creates its own demand."</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Sales Era (late 1920s–mid 1950s)</b><span>Focus: Beat competition. "My product is superior than yours."</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Marketing Department Era</b><span>Focus: Coordinate and control.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Marketing Company Era (mid 1950s →)</b><span>Focus: Long-run customer satisfaction. "The customer is king."</span></div></div>
+        </div>
+      </div>
+
+      <h3>Emergence of the Marketing Concept</h3>
+      <div class="define reveal">
+        <span class="df-tag">The Marketing Concept</span>
+        <p>The process of planning and executing the <b>conception, pricing, promotion and distribution</b> of ideas, goods and services to create exchanges that satisfy individual and organizational goals. It <b>starts with identifying customer needs and wants</b> and ends with satisfying them through a coordinated set of activities that also lets the firm achieve its own goals.</p>
+      </div>
+
+      <p>For a firm to survive it must <b>Adapt → Survive → Flourish</b>, with the marketing concept resting on three pillars: <b>customer satisfaction</b>, <b>company effort</b>, and <b>profit</b>.</p>
+
+      <h4>Features of the Marketing Concept</h4>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">1</div><h4>Consumer Orientation</h4><p>Everything begins with the consumer's needs.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">2</div><h4>Long-term Profitability</h4><p>Sustained profit rather than one-off sales.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">3</div><h4>Functional Integration</h4><p>All functions work together for the customer.</p></div>
+      </div>
+
+      <h3>Selling vs Marketing Philosophy</h3>
+      <div class="versus reveal">
+        <div class="vs-side left">
+          <h4 style="color:var(--c-blue)">Selling Philosophy</h4>
+          <p style="font-size:.9rem;color:var(--ink-faint);margin-bottom:10px">Production → Selling → Consumption</p>
+          <ul>
+            <li>Output is <b>"sold"</b> to consumers.</li>
+            <li>Looks at the <b>individual, single consumer</b>.</li>
+            <li>Seeks <b>sales rather than profit</b>.</li>
+            <li><b>Short-term</b> goal orientation.</li>
+            <li>Concerned with current inventory reduction.</li>
+            <li><b>Narrower view</b> of consumer needs.</li>
+            <li>Informal planning and feedback.</li>
+          </ul>
+        </div>
+        <div class="vs-mid">vs</div>
+        <div class="vs-side right">
+          <h4 style="color:var(--brand)">Marketing Philosophy</h4>
+          <p style="font-size:.9rem;color:var(--ink-faint);margin-bottom:10px">Consumer need → Satisfaction → Org. goal</p>
+          <ul>
+            <li><b>Consumer-oriented</b>; stresses research &amp; consumer analysis.</li>
+            <li>Looks at <b>groups</b> of consumers.</li>
+            <li><b>Profit-oriented</b>, directed to long-range goals.</li>
+            <li>A <b>two-way interactive</b> process.</li>
+            <li>Appropriate adaptation to marketing environment.</li>
+            <li><b>Broad view</b> of consumer needs.</li>
+            <li>Integrated planning &amp; feedback.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>The Marketing Concept — Four Pillars</h3>
+      <div class="grid grid-4">
+        <div class="concept k-blue reveal"><div class="cnum">◎</div><h4>Consumer Orientation</h4><p>Centre everything on the consumer.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">◉</div><h4>Goal Oriented</h4><p>Achieve organizational goals.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">⊕</div><h4>Integrated Marketing Focus</h4><p>All departments coordinated.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">♥</div><h4>Value-Based Philosophy</h4><p>A market-driven approach delivering value.</p></div>
+      </div>
+
+      <div class="callout callout-note">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Exchanges Must Be Socially Responsible</span>
+        Both buyer and seller should consider the impact of an exchange on <b>society and the environment</b>.
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 15 — MARKETING MIX (4Ps / 7Ps)
+         ============================================================ -->
+    <section class="module" id="mkt-mix">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">15</span> Unit IV · Marketing</div>
+        <h2>The Marketing Mix — 4Ps &amp; 7Ps</h2>
+        <p>The controllable elements a firm blends to satisfy its target market — the classic 4Ps, expanded to 7Ps for services.</p>
+      </div>
+
+      <h3>The Classic Marketing Mix — 4Ps</h3>
+      <div class="grid grid-4">
+        <div class="concept k-blue reveal"><div class="cnum">P¹</div><h4>Product</h4><p>The goods/services offered — at core, tangible and augmented levels.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">P²</div><h4>Price</h4><p>What customers pay; pricing of services differs from pricing of goods.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">P³</div><h4>Place</h4><p>Where &amp; how the product reaches the customer.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">P⁴</div><h4>Promotion</h4><p>Communicating value to the target market.</p></div>
+      </div>
+
+      <h3>The Expanded Marketing Mix — 7Ps (for Services)</h3>
+      <p>Services require three additional elements because production, delivery and consumption happen together:</p>
+      <div class="grid grid-3">
+        <div class="concept k-teal reveal"><div class="cnum">P⁵</div><h4>People</h4><p>Co-producers in designing the service; frontline personnel and even other customers shape perception.</p></div>
+        <div class="concept k-teal reveal"><div class="cnum">P⁶</div><h4>Process</h4><p>Production, delivery &amp; consumption occur simultaneously; includes service encounters &amp; mechanization.</p></div>
+        <div class="concept k-teal reveal"><div class="cnum">P⁷</div><h4>Physical Evidence</h4><p>Attaches an element of tangibility to an intangible service.</p></div>
+      </div>
+
+      <h3>Detailed Breakdown</h3>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Element</th><th>Key Points</th></tr></thead>
+          <tbody>
+            <tr><td>Product</td><td>Three levels — <b>Core</b>, <b>Tangible</b>, <b>Augmented</b>. Pricing of services is very different from pricing of goods.</td></tr>
+            <tr><td>Pricing</td><td>Higher price → better perceived quality. High fixed cost, low variable cost. Prices depend on demand.</td></tr>
+            <tr><td>Promotion</td><td>Cannot be carried out in isolation. High perceived risk for service consumers; involves service personnel &amp; customer participation.</td></tr>
+            <tr><td>Place</td><td>Physical location; physical appearance &amp; ambience; decision on types of intermediaries.</td></tr>
+            <tr><td>People</td><td>Co-producer in designing the service; frontline delivery; other customers affect perception.</td></tr>
+            <tr><td>Process</td><td>Simultaneous production/delivery/consumption; customer service encounters; mechanization of service processes.</td></tr>
+            <tr><td>Physical Evidence</td><td>Attaches an element of tangibility to the service.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 16 — MARKET SEGMENTATION
+         ============================================================ -->
+    <section class="module" id="segment">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">16</span> Unit IV · Marketing</div>
+        <h2>Market Segmentation</h2>
+        <p>Dividing a market into groups of customers with similar tastes and preferences — and the four bases on which it is done.</p>
+      </div>
+
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Dividing the market by <b>grouping the customers with similar tastes and preferences</b> into one segment is called segmentation. It is the method for achieving maximum market response from limited marketing resources by recognizing differences in the response characteristics of various parts of the market.</p>
+      </div>
+
+      <h3>Bases (Criteria) for Segmenting Consumer Markets</h3>
+      <div class="grid grid-2">
+        <div class="concept k-blue reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <h4>Geographic Segmentation</h4>
+          <p>Markets divided by geographic areas — localities, regions, cities, states, countries. <em>E.g. Times of India has local editions; raincoats sold mostly in North Indian states.</em></p>
+        </div>
+        <div class="concept k-green reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 8a3 3 0 0 1 0 6" stroke-linecap="round"/></svg></div>
+          <h4>Demographic Segmentation</h4>
+          <p>Groups based on demographic attributes — <b>age &amp; lifecycle stage, gender, income, generation, social class</b>.</p>
+        </div>
+        <div class="concept k-purple reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2zM10 21h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Psychographic Segmentation</h4>
+          <p>Helps understand buyer behavior and design communication that appeals to the target — based on <b>lifestyles, personality, values</b>.</p>
+        </div>
+        <div class="concept k-orange reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 14l4-4 3 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Behavioral Segmentation</h4>
+          <p>Based on behavior customers show toward product usage — <b>occasions, benefits, usage rates</b> (heavy/medium/light, e.g. British Airways).</p>
+        </div>
+      </div>
+
+      <h3>Segmentation by Loyalty Status</h3>
+      <p>Markets can be segmented by the intensity of customers' brand loyalty:</p>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Type</th><th>Description</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td>Hard-core Loyal</td><td>Customers extremely loyal to one brand.</td><td>Volkswagen Beetle owners.</td></tr>
+            <tr><td>Split Loyal</td><td>Use more than one brand; loyalty divided between two or three brands.</td><td>Using 2–3 brands of perfume.</td></tr>
+            <tr><td>Shifting Loyal</td><td>Shift loyalty from one brand to another over time.</td><td>Cinthol soap user shifting to Lux.</td></tr>
+            <tr><td>Switchers</td><td>Not brand-specific; display variety-seeking behavior.</td><td>No fixed preference.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Determining Segmentation — The Process</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Five Steps to Build a Segmentation Strategy</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Setting Expectations / Objectives</b><span>Purpose of segmentation &amp; expectations of which segments may exist.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Identify Customer Segments</b><span>Whom competitors sell to; what public data is available; what data to collect &amp; how.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Evaluate Potential Segments</b><span>Assess risk; choose to cater to one customer type over another.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Develop Segment Strategy</b><span>Define a successful strategy &amp; how to measure if it works.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Launch and Monitor</b><span>Overcome execution barriers; communicate launch internally.</span></div></div>
+        </div>
+      </div>
+
+      <h3>Benefits vs Limitations</h3>
+      <div class="grid grid-2">
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--c-green)">Benefits</h4>
+          <ul>
+            <li>Increased resource efficiency.</li>
+            <li>Stronger brand image.</li>
+            <li>Greater potential for brand loyalty.</li>
+            <li>Stronger market differentiation.</li>
+            <li>Better targeted digital advertising.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h4 style="margin-top:0;color:var(--brand)">Limitations</h4>
+          <ul>
+            <li>Higher upfront marketing expenses.</li>
+            <li>Increased product line complexity.</li>
+            <li>Greater risk of misassumptions.</li>
+            <li>Higher reliance on reliable data.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 17 — NEW PRODUCT DEVELOPMENT
+         ============================================================ -->
+    <section class="module" id="npd">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">17</span> Unit IV · Marketing</div>
+        <h2>New Product Development (NPD)</h2>
+        <p>How firms organise for and run the process of bringing a brand-new product from idea to market.</p>
+      </div>
+
+      <h3>Organizing the Product Development Process</h3>
+      <div class="grid grid-4">
+        <div class="concept reveal"><div class="cnum">PM</div><h4>Product Managers</h4><p>Own a product line end-to-end.</p></div>
+        <div class="concept reveal"><div class="cnum">PC</div><h4>Product Committees</h4><p>Cross-functional review groups.</p></div>
+        <div class="concept reveal"><div class="cnum">PD</div><h4>Product Department</h4><p>Dedicated NPD department.</p></div>
+        <div class="concept reveal"><div class="cnum">VT</div><h4>Venture Teams</h4><p>Special teams for new ventures.</p></div>
+      </div>
+
+      <h3>The New Product Development Process</h3>
+      <div class="diagram reveal">
+        <div class="diagram-cap">Seven Steps from Idea to Launch</div>
+        <div class="flow">
+          <div class="flow-step"><div class="fs-num">1</div><div class="fs-body"><b>Idea Generation</b><span>Systematic search for ideas — internal sources, customers, competitors, distributors, suppliers, top management.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">2</div><div class="fs-body"><b>Idea Screening</b><span>Spot good ideas &amp; drop poor ones. Criteria: market size, product price, development time &amp; costs, manufacturing costs, rate of return.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">3</div><div class="fs-body"><b>Concept Development &amp; Testing</b><span>Develop ideas into alternative concepts → test with target customers → choose the best one.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">4</div><div class="fs-body"><b>Marketing Strategy Development</b><span>Target market, positioning, sales/profit goals, price, distribution, budget, long-term mix.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">5</div><div class="fs-body"><b>Business Analysis</b><span>Review sales, costs &amp; profit projections to see if they meet company objectives. If no → eliminate; if yes → develop.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">6</div><div class="fs-body"><b>Product Development</b><span>Turn the concept into a physical product.</span></div></div>
+          <div class="flow-arrow"></div>
+          <div class="flow-step"><div class="fs-num">7</div><div class="fs-body"><b>Test Marketing</b><span>Test in real/simulated markets before full launch.</span></div></div>
+        </div>
+      </div>
+
+      <h4>Marketing Strategy Statement — Three Parts</h4>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">I</div><h4>Part One — Overall</h4><p>Target market, planned product positioning, sales &amp; profit goals, market share.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">II</div><h4>Part Two — Short-Term</h4><p>Product's planned price, distribution, marketing budget.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">III</div><h4>Part Three — Long-Term</h4><p>Sales &amp; profit goals, marketing-mix strategy.</p></div>
+      </div>
+
+      <h4>Test Marketing — Three Approaches</h4>
+      <div class="grid grid-3">
+        <div class="card reveal"><h4 style="margin-top:0;color:var(--c-blue)">Standard Test Market</h4><p>A full marketing campaign in a small number of representative cities.</p></div>
+        <div class="card reveal"><h4 style="margin-top:0;color:var(--c-green)">Controlled Test Market</h4><p>A few stores that have agreed to carry new products for a fee.</p></div>
+        <div class="card reveal"><h4 style="margin-top:0;color:var(--c-orange)">Simulated Test Market</h4><p>Test in a simulated shopping environment with a sample of consumers.</p></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MODULE 18 — FINANCIAL MANAGEMENT
+         ============================================================ -->
+    <section class="module" id="finance">
+      <div class="module-head reveal">
+        <div class="module-kicker"><span class="knum">18</span> Unit V · Finance</div>
+        <h2>Financial Management</h2>
+        <p>Planning, organizing, directing and controlling an organization's financial activities — including its functions, scope, importance and working capital management.</p>
+      </div>
+
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Financial management is the <b>strategic planning, organizing, directing and controlling</b> of an organization's financial activities to ensure efficient acquisition, deployment and utilization of funds. It focuses on profitability, expenses, cash flow, credit, and maximizing shareholder value through short-term working capital and long-term strategic decisions like <b>capital budgeting</b> and <b>dividend policies</b>.</p>
+      </div>
+
+      <h3>Functions of Financial Management</h3>
+      <div class="grid grid-4">
+        <div class="concept k-blue reveal"><div class="cnum">①</div><h4>Procurement</h4><p>Raising funds via equity, debt or internal sources at minimal cost.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">②</div><h4>Allocation</h4><p>Investing in assets and projects for optimal returns.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">③</div><h4>Liquidity Management</h4><p>Maintaining cash for operations and obligations.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">④</div><h4>Control</h4><p>Monitoring via budgets, ratios and forecasts.</p></div>
+      </div>
+
+      <h3>Scope of Financial Management</h3>
+      <p>The scope refers to its broad areas of application in planning, acquiring, utilizing and controlling financial resources to meet organizational goals:</p>
+      <div class="grid grid-3">
+        <div class="concept k-blue reveal"><div class="cnum">I</div><h4>Investment Decisions</h4><p>Capital budgeting for long-term fixed assets &amp; working capital management for short-term assets like inventory and receivables.</p></div>
+        <div class="concept k-green reveal"><div class="cnum">F</div><h4>Financing Decisions</h4><p>Determining capital structure (debt vs equity mix) &amp; selecting sources — shares, loans, public deposits.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">D</div><h4>Dividend Decisions</h4><p>Allocating net profits between shareholder dividends and retained earnings for reinvestment.</p></div>
+        <div class="concept k-teal reveal"><div class="cnum">L</div><h4>Liquidity Management</h4><p>Ensuring adequate cash for operations, payments and liabilities.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">C</div><h4>Financial Controls</h4><p>Ratio analysis, budgeting, forecasting and profit control.</p></div>
+      </div>
+
+      <h3>Importance of Financial Management</h3>
+      <ul>
+        <li><b>Optimal Resource Use</b> — allocates limited funds to high-return projects, controlling costs and boosting profitability.</li>
+        <li><b>Cash Flow Stability</b> — maintains liquidity for operations, salaries and debts, preventing crises.</li>
+        <li><b>Strategic Guidance</b> — provides data for expansion, investment and market-entry decisions.</li>
+        <li><b>Risk Mitigation</b> — identifies and counters financial risks like market fluctuations.</li>
+        <li><b>Investor Confidence</b> — transparent reporting attracts funding and ensures compliance.</li>
+        <li><b>Long-Term Growth</b> — supports budgeting, forecasting and sustainable expansion.</li>
+      </ul>
+
+      <h3>Working Capital Management</h3>
+      <div class="define reveal">
+        <span class="df-tag">Definition</span>
+        <p>Working capital management involves planning and controlling <b>current assets</b> (cash, receivables, inventory) and <b>current liabilities</b> (payables, short-term debt) to ensure liquidity while minimizing costs and risks. It is calculated as <b>Current Assets − Current Liabilities</b>.</p>
+      </div>
+
+      <h4>Key Components</h4>
+      <div class="grid grid-4">
+        <div class="concept k-green reveal"><div class="cnum">💵</div><h4>Cash Management</h4><p>Optimal cash for daily operations and emergencies without excess idle funds.</p></div>
+        <div class="concept k-blue reveal"><div class="cnum">↓</div><h4>Accounts Receivable</h4><p>Speeding collections via credit policies to reduce delays.</p></div>
+        <div class="concept k-orange reveal"><div class="cnum">↑</div><h4>Accounts Payable</h4><p>Extending supplier payments strategically without damaging relationships.</p></div>
+        <div class="concept k-purple reveal"><div class="cnum">📦</div><h4>Inventory Management</h4><p>Balancing stock to avoid overstocking (ties up cash) or shortages (lost sales).</p></div>
+      </div>
+
+      <h4>Objectives of Working Capital Management</h4>
+      <ul>
+        <li><b>Ensure Liquidity</b> — meet short-term obligations like supplier payments and payroll without disruptions.</li>
+        <li><b>Minimize Costs</b> — reduce capital tied in receivables or inventory, lowering financing needs.</li>
+        <li><b>Maximize Profitability</b> — optimize the cash conversion cycle for better returns on assets.</li>
+        <li><b>Operational Efficiency</b> — free cash for growth, R&amp;D or expansions.</li>
+        <li><b>Risk Reduction</b> — balance solvency (ability to pay debts) with profitability.</li>
+      </ul>
+
+      <div class="callout callout-exam">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 3 8l9 5 9-5-9-5z" stroke-linejoin="round"/><path d="M3 8v6M7 10.5V15c0 1 2.2 2.5 5 2.5s5-1.5 5-2.5v-4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="callout-title">Exam Tip — The 3 Financial Decisions</span>
+        Almost every Financial Management question hinges on the three core decisions: <b>Investment</b> (where to put money), <b>Financing</b> (where to get money), and <b>Dividend</b> (what to do with profits).
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="foot">
+      <div class="foot-top">
+        <div style="max-width:320px">
+          <b>PPM Notes</b>
+          <p style="margin-top:8px;font-size:.9rem;line-height:1.6">Principles &amp; Practices of Management — a complete revision companion built from your B.Tech 4th-semester lecture decks. Best of luck for ESE 2026.</p>
+        </div>
+        <div class="foot-modules">
+          <a href="#intro">Introduction</a>
+          <a href="#evolution">Evolution of Theory</a>
+          <a href="#roles">Roles &amp; Functions</a>
+          <a href="#planning">Planning</a>
+          <a href="#staffing">Staffing</a>
+          <a href="#controlling">Controlling</a>
+          <a href="#hrm">HRM</a>
+          <a href="#recruit">Recruitment</a>
+          <a href="#mkt-evol">Marketing</a>
+          <a href="#mkt-mix">Marketing Mix</a>
+          <a href="#segment">Segmentation</a>
+          <a href="#npd">New Product Dev.</a>
+          <a href="#finance">Finance</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        Compiled for study &amp; revision purposes from course lecture material. · Use the <b>⌘/Ctrl + P</b> shortcut to print or save as PDF. · Toggle light/dark with the theme button.
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<button id="totop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
